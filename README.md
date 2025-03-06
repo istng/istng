@@ -1,5 +1,5 @@
 ### 🔨 Currenttly developing
-- [Movie Billboard by Schedule](https://cartelerahoy.web.app)  
+- [Movie Billboard by Schedule](https://cartelerahoy.com.ar)  
 Developing a full stack solution to see movies on local Buenos Aires theaters schedule. Frontend written in **`React.JS`**, backend in **`Python 3.10`**. Currently running backend on a local **`Raspberry Pi 3`**, and hosting the frontend on Google's **`Firebase`**.
 
 ---
